@@ -1,0 +1,32 @@
+# Ejectra — ultra-nowoczesny odpowiednik USB Safely Remove, napisany w Rust.
+# Workspace: core (logika) -> windows (Win32 FFI) -> cli / gui (natywne Win32).
+# Szczegóły architektury: AGENTS.md i docs/struktura.md. Instrukcje dla agentów: AGENTS.md.
+[workspace]
+resolver = "2"
+members = [
+    "crates/ejectra-core",
+    "crates/ejectra-windows",
+    "crates/ejectra-cli",
+    "apps/ejectra",
+]
+
+[workspace.package]
+edition = "2021"
+rust-version = "1.88"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+toml = "0.8"
+clap = { version = "4", features = ["derive"] }
+
+ejectra-core = { path = "crates/ejectra-core" }
+ejectra-windows = { path = "crates/ejectra-windows" }
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = "symbols"
+opt-level = 3
