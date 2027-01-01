@@ -1,0 +1,34 @@
+[package]
+name = "ejectra"
+version = "0.1.2"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Bezpieczne odłączanie USB — menu w zasobniku (natywne Win32)"
+
+[[bin]]
+name = "ejectra"
+path = "src/main.rs"
+
+[dependencies]
+ejectra-core = { path = "../../crates/ejectra-core" }
+ejectra-windows = { path = "../../crates/ejectra-windows" }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Dwm",
+    "Win32_Graphics_Gdi",
+    "Win32_Security",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Registry",
+    "Win32_System_Threading",
+    "Win32_UI_Controls",
+    "Win32_UI_Controls_Dialogs",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[build-dependencies]
+winresource = "0.1"
