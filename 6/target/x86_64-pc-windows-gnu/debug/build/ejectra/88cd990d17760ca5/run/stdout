@@ -1,0 +1,4 @@
+cargo:rerun-if-changed=ejectra.ico
+cargo:rerun-if-changed=icons
+cargo:rustc-link-search=native=/home/user/sandbox/target/x86_64-pc-windows-gnu/debug/build/ejectra/88cd990d17760ca5/out
+cargo:rustc-link-arg=/home/user/sandbox/target/x86_64-pc-windows-gnu/debug/build/ejectra/88cd990d17760ca5/out/main_res.o
