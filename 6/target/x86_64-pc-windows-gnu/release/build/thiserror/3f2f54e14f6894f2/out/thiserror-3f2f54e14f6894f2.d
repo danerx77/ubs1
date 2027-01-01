@@ -1,0 +1,14 @@
+/home/user/sandbox/target/x86_64-pc-windows-gnu/release/build/thiserror/3f2f54e14f6894f2/out/thiserror-3f2f54e14f6894f2.d: /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/lib.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/aserror.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/display.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/var.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/private.rs /home/user/sandbox/target/x86_64-pc-windows-gnu/release/build/thiserror/7e7b82a73607d55e/out/private.rs
+
+/home/user/sandbox/target/x86_64-pc-windows-gnu/release/build/thiserror/3f2f54e14f6894f2/out/libthiserror-3f2f54e14f6894f2.rlib: /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/lib.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/aserror.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/display.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/var.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/private.rs /home/user/sandbox/target/x86_64-pc-windows-gnu/release/build/thiserror/7e7b82a73607d55e/out/private.rs
+
+/home/user/sandbox/target/x86_64-pc-windows-gnu/release/build/thiserror/3f2f54e14f6894f2/out/libthiserror-3f2f54e14f6894f2.rmeta: /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/lib.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/aserror.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/display.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/var.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/private.rs /home/user/sandbox/target/x86_64-pc-windows-gnu/release/build/thiserror/7e7b82a73607d55e/out/private.rs
+
+/home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/lib.rs:
+/home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/aserror.rs:
+/home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/display.rs:
+/home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/var.rs:
+/home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.30/src/private.rs:
+/home/user/sandbox/target/x86_64-pc-windows-gnu/release/build/thiserror/7e7b82a73607d55e/out/private.rs:
+
+# env-dep:OUT_DIR=/home/user/sandbox/target/x86_64-pc-windows-gnu/release/build/thiserror/7e7b82a73607d55e/out
