@@ -1,0 +1,10 @@
+/home/user/sandbox/target/x86_64-pc-windows-gnu/release/build/anstyle-wincon/c3aa2c1518e5ea65/out/anstyle_wincon-c3aa2c1518e5ea65.d: /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.12/src/lib.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.12/src/ansi.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.12/src/stream.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.12/src/windows.rs
+
+/home/user/sandbox/target/x86_64-pc-windows-gnu/release/build/anstyle-wincon/c3aa2c1518e5ea65/out/libanstyle_wincon-c3aa2c1518e5ea65.rlib: /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.12/src/lib.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.12/src/ansi.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.12/src/stream.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.12/src/windows.rs
+
+/home/user/sandbox/target/x86_64-pc-windows-gnu/release/build/anstyle-wincon/c3aa2c1518e5ea65/out/libanstyle_wincon-c3aa2c1518e5ea65.rmeta: /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.12/src/lib.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.12/src/ansi.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.12/src/stream.rs /home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.12/src/windows.rs
+
+/home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.12/src/lib.rs:
+/home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.12/src/ansi.rs:
+/home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.12/src/stream.rs:
+/home/user/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-wincon-3.0.12/src/windows.rs:
